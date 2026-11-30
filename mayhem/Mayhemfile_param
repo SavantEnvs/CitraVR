@@ -1,0 +1,9 @@
+project: savantenvs/CitraVR
+target: fuzz-param
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-param/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_param
+    libfuzzer: true
+    timeout: 5
